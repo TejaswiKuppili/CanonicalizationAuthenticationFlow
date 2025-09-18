@@ -1,0 +1,6 @@
+@TruIDApiPOC_HostAddress = http://localhost:5071
+
+GET {{TruIDApiPOC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
